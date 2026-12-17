@@ -71,7 +71,7 @@ OBC propose une **plateforme unique** où :
 
 Une page publique présentant le centre sportif, ses activités et le processus d'inscription.
 
-![Landing page](.github/assets/landing.png)
+![Landing page](.github/assets/obc_landing.png)
 
 ---
 
@@ -153,8 +153,6 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 
 ---
 
-
-
 ## 🛠️ Technologies
 
 ### Frontend
@@ -185,19 +183,9 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 | Technologie | Usage |
 |------------|-------|
 | **Docker** | Conteneurisation |
-| **Kubernetes** | Orchestration (EKS/GKE/AKS) |
-| **Terraform** | Infrastructure as Code |
-| **AWS / GCP / Azure** | Déploiement multi-cloud |
+| **AWS** | Stockage cloud |
 | **GitHub Actions** | Pipelines CI/CD |
 
-### Monitoring & Messaging
-
-| Technologie | Usage |
-|------------|-------|
-| **Prometheus** | Collecte de métriques |
-| **Grafana** | Dashboards & alerting |
-| **RabbitMQ** | Messagerie asynchrone |
-| **MongoDB** | Logs & analytics |
 
 ---
 
@@ -230,7 +218,6 @@ Ce projet est sous licence **MIT** – voir le fichier [LICENSE](LICENSE) pour p
 ## 🙏 Remerciements
 
 - La communauté **NestJS** pour ce framework exceptionnel
-- L'équipe **Next.js** pour l'App Router
 - **Drizzle** pour l'ORM type-safe
 - Tous les contributeurs et testeurs
 
