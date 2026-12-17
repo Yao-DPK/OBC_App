@@ -1,10 +1,4 @@
-## 📝 README – Partie 1/3 : Fonctionnement & Objectifs
 
-Commençons par la première section. Je vais écrire en anglais (standard GitHub), mais je peux traduire en français si tu préfères.
-
----
-
-```markdown
 # 🏀 OBC – Sports Center Management Platform
 
 > **A complete SaaS platform for managing a sports center with 200+ members** – registrations, events, payments, and multi-role management.
@@ -63,7 +57,6 @@ OBC provides a **single platform** where:
      Admin generates         Member can access
      registration            dashboard, events,
      certificate             and payments
-```
 
 ---
 
@@ -181,7 +174,6 @@ Admins can manage all registrations in a centralized interface:
 | **PostgreSQL** | Main database |
 | **Drizzle ORM** | Type-safe ORM |
 | **JWT + bcrypt** | Authentication |
-| **Stripe API** | Payments |
 
 ### DevOps & Cloud
 
@@ -190,17 +182,10 @@ Admins can manage all registrations in a centralized interface:
 | **Docker** | Containerization |
 | **Kubernetes** | Orchestration (EKS/GKE/AKS) |
 | **Terraform** | Infrastructure as Code |
-| **AWS / GCP / Azure** | Multi-cloud deployment |
+| **AWS** | Storage |
 | **GitHub Actions** | CI/CD pipelines |
 
 ### Monitoring & Messaging
-
-| Technology | Purpose |
-|------------|---------|
-| **Prometheus** | Metrics collection |
-| **Grafana** | Dashboards & alerting |
-| **RabbitMQ** | Async messaging |
-| **MongoDB** | Logs & analytics |
 
 ---
 
@@ -225,18 +210,10 @@ Admins can manage all registrations in a centralized interface:
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 Acknowledgments
 
 - **NestJS** community for the amazing framework
-- **Next.js** team for the App Router
 - **Drizzle** for the type-safe ORM
-- **Stripe** for the payment infrastructure
 - All contributors and testers
 
 ---
