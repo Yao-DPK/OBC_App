@@ -184,10 +184,7 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 
 | Technologie | Usage |
 |------------|-------|
-| **Docker** | Conteneurisation |
-| **Kubernetes** | Orchestration (EKS/GKE/AKS) |
-| **Terraform** | Infrastructure as Code |
-| **AWS / GCP / Azure** | Déploiement multi-cloud |
+| **AWS** | Stockage |
 | **GitHub Actions** | Pipelines CI/CD |
 
 ### Monitoring & Messaging
