@@ -183,18 +183,6 @@ Admins can manage all registrations in a centralized interface:
 |------------|---------|
 | **AWS** | Storage |
 | **GitHub Actions** | CI/CD pipelines |
-
-### Monitoring & Messaging
-
----
-
-## 🔗 Links
-
-| Resource | Link |
-|----------|------|
-| 🌐 **Live App** | [https://app.olympicbasket.com](https://app.olympicbasket.com) |
-
-
 ---
 
 ## 👤 Author
