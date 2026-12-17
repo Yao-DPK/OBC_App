@@ -187,23 +187,6 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 | **AWS** | Stockage |
 | **GitHub Actions** | Pipelines CI/CD |
 
-### Monitoring & Messaging
-
-| Technologie | Usage |
-|------------|-------|
-| **Prometheus** | Collecte de métriques |
-| **Grafana** | Dashboards & alerting |
-| **RabbitMQ** | Messagerie asynchrone |
-| **MongoDB** | Logs & analytics |
-
----
-
-## 🔗 Liens
-
-| Ressource | Lien |
-|-----------|------|
-| 🌐 **App en ligne** | [https://app.olympicbasket.com](https://app.olympicbasket.com) |
-
 ---
 
 ## 👤 Auteur
