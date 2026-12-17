@@ -181,9 +181,6 @@ Admins can manage all registrations in a centralized interface:
 
 | Technology | Purpose |
 |------------|---------|
-| **Docker** | Containerization |
-| **Kubernetes** | Orchestration (EKS/GKE/AKS) |
-| **Terraform** | Infrastructure as Code |
 | **AWS** | Storage |
 | **GitHub Actions** | CI/CD pipelines |
 
