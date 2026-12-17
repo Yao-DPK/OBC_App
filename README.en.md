@@ -38,6 +38,7 @@ OBC provides a **single platform** where:
 
 ### Workflow Overview
 
+```
 ┌─────────────────────────────────────────────────────────────────┐
 │                     MEMBER REGISTRATION FLOW                    │
 └─────────────────────────────────────────────────────────────────┘
@@ -59,6 +60,7 @@ OBC provides a **single platform** where:
      certificate             and payments
 
 ---
+```
 
 ## ✨ Features
 
