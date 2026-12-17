@@ -186,15 +186,6 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 | **AWS** | Stockage cloud |
 | **GitHub Actions** | Pipelines CI/CD |
 
-
----
-
-## 🔗 Liens
-
-| Ressource | Lien |
-|-----------|------|
-| 🌐 **App en ligne** | [https://appstaging.olympicbasket.com](https://app.olympicbasket.com) |
-
 ---
 
 ## 👤 Auteur
