@@ -1,4 +1,4 @@
-# 🏀 OBC – Plateforme de gestion de centre sportif
+# 🏀 Plateforme de gestion de centre sportif
 
 > **Une plateforme SaaS complète pour la gestion d'un centre sportif de 200+ licenciés** – inscriptions, événements, paiements et gestion multi-rôles.
 
@@ -193,7 +193,7 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 
 | Ressource | Lien |
 |-----------|------|
-| 🌐 **App en ligne** | [https://app.olympicbasket.com](https://app.olympicbasket.com) |
+| 🌐 **App en ligne** | [https://appstaging.olympicbasket.com](https://app.olympicbasket.com) |
 
 ---
 
@@ -206,12 +206,6 @@ Les administrateurs gèrent toutes les inscriptions dans une interface centralis
 - 💼 LinkedIn : [linkedin.com/in/yaokonan](https://www.linkedin.com/in/yaokonan/)
 - 🐙 GitHub : [github.com/Yao-DPK](https://github.com/Yao-DPK/)
 - 📧 Email : [yao.konan2709@gmail.com](mailto:yao.konan2709@gmail.com)
-
----
-
-## 📄 Licence
-
-Ce projet est sous licence **MIT** – voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ---
 
